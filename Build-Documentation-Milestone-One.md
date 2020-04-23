@@ -1,4 +1,4 @@
-The build documentation for each server used in week 1. We used X Vms, which are listed below:
+The build documentation for each server used in week 1. We used the following Vms, which are listed below:
 
 fw1-
 Configure both the LAN and WAN with your respective IP addresses, Subnet mask, Default gateway, and DNS server. The
