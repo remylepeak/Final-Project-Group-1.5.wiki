@@ -22,5 +22,5 @@ mgmt1-
 Mgmt1 will use server core to manage the network. Configure IP address, Subnet mask, Default gateway, and DNS server. Ours are 172.16.1.14, 255.255.255.0, 172.16.1.2, 172.16.1.12. Give it a hostname and reboot, then log in with the domain user. Install the Remote Server Administration Tools, including Role Administration Tools, DCHP and DNS Server Tools, and File Services Tools in  server manager. You should be able to create new Domain users, and add one to the Domain Admin Users group. Create AAA and PTR records for all of the hosts you have configured so far. 
 
 Redundant ADDS-
-Add the Role Server Gluster through Server Manager. Add the two VMS, DC1 and DC2 to use to make the redundancy work. Configure the rest, then it will be set up. 
+Add the Role Failover Clustering through Server Manager. Add the two VMS, DC1 and DC2 to use to make the redundancy work. Configure the rest, then it will be set up. 
 
