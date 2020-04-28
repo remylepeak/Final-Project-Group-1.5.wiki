@@ -1,8 +1,3 @@
-The build documentation for each server used in week 1. We used the following Vms, which are listed below:
-
-fw1-
-Configure both the LAN and WAN with your respective IP addresses, Subnet mask, Default gateway, and DNS server. The
-WAN IP is 10.0.17.15/24, the LAN IP is 172.16.1.2/24. Configure the rest of the settings as normal
 
 w1-
 Automatically logged in upon startup. Make your way to IPv4 properties. Enter IP address, Subnet mask, Default gateway, and DNS server. Ours were 172.16.1.100, 255.255.255.0, 172.16.1.2, 172.16.1.12 respectively. 
