@@ -1,1 +1,1 @@
-d
+Configure both the LAN and WAN with your respective IP addresses, Subnet mask, Default gateway, and DNS server. The WAN IP is 10.0.17.15/24, the LAN IP is 172.16.1.2/24. Configure the rest of the settings as normal
