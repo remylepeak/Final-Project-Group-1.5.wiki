@@ -1,0 +1,1 @@
+Use sconfig to network properly IP address, Subnet mask, Default gateway, and DNS server. Ours are 172.16.1.13, 255.255.255.0, 172.16.1.2, 172.16.1.12 respectively.
