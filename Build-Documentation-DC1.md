@@ -1,0 +1,1 @@
+dc1 will serve as the VM to install AD services for Server Core. Use sconfig to network properly IP address, Subnet mask, Default gateway, and DNS server. 172.16.1.12, 255.255.255.0, 172.16.1.2, 172.16.1.12 respectively. Install the commands for a new forest using powershell through elevation.
