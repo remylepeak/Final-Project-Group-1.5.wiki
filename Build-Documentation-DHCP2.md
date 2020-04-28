@@ -1,1 +1,1 @@
-2
+DHCP2 will be used for both ansible and redundant DCHP. For ansible, it will be controlled from an ssh connection from mgmt2(ubuntu).
