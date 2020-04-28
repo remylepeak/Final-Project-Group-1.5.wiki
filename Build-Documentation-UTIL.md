@@ -1,1 +1,1 @@
-3
+Util will need to be networked and domain joined. It will also be used to with ansible to add a playbook via MGMT2. First go into nmtui to configure the network settings. 
