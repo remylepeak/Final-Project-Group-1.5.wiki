@@ -1,0 +1,1 @@
+Automatically logged in upon startup. Make your way to IPv4 properties. Enter IP address, Subnet mask, Default gateway, and DNS server. Ours were 172.16.1.150, 255.255.255.0, 172.16.1.2, 172.16.1.12 respectively. Join the domain, FINAL or final.local with w2 once it is set up.
