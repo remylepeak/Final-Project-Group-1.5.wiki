@@ -1,1 +1,1 @@
-4
+Docker will be configured as normal and used to set up an application on the docker VM. 
