@@ -1,1 +1,1 @@
-Use sconfig to network properly IP address, Subnet mask, Default gateway, and DNS server. Ours are 172.16.1.13, 255.255.255.0, 172.16.1.2, 172.16.1.12 respectively.
+DC1 will be used for redundant ADDS along with DC2. Use sconfig to network properly IP address, Subnet mask, Default gateway, and DNS server. Ours are 172.16.1.13, 255.255.255.0, 172.16.1.2, 172.16.1.12 respectively. When you promote mgmt1 to a domain controller, make sure to add DC1 and DC2 as the two ADDS server in the wizard. 
