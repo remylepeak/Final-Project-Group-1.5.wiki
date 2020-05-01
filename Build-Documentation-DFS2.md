@@ -1,1 +1,1 @@
-6
+Using sconfig set the ip address to an available ip in your domain. Our DFS2 has the ip of 172.16.1.18. Add DFS2 to server manager on MGMT1 and use add roles and features to install dfs reflection under file and ISCSI services.
