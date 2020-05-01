@@ -1,1 +1,1 @@
-Docker will be configured as normal and used to set up an application on the docker VM. P
+Docker will be configured as normal and used to set up an application on the docker VM. Properly network the IP address, Subnet mask, Default gateway, and DNS server. Ours are 172.16.1.5, /24, 172.16.1.2, and 172.16.1.12 respectively. You will need to know how to edit the 50-cloud-init.yaml and 01-netcfg.yaml files in order to set the IP and set the hostname permanently. Add it to the domain, final.local, and give it A and PTR records. Configure docker using steps 1-3 from this link . 
